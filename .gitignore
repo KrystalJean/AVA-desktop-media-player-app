@@ -1,0 +1,6 @@
+# Ignore build output
+dist/
+# Ignore node modules
+node_modules/
+# MacOS system files
+.DS_Store
